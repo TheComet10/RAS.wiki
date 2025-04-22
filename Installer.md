@@ -9,11 +9,11 @@ Just click on it...
 ### How do I install the RAS installer?
 Very simple, it's already on GitHub, right here: [Installer](https://github.com/TheComet10/RAS/releases/tag/Installer) .
 
-## Common Problems of RAS Installer:
+## Common Problems of RAS Installer
 The installer can have some issues that can be mostly resolved by using Administrator privileges.
 One known issue is that it doesn't install Runtime .NET8, but sends you to the distributors web page to download it. You have to do so, otherwise the launcher can't work. I promise I'll improve it the future, so that it can be a part of the installer's installation.
 
-### Not Starting Problem:
+### Not Starting Problem
 It seems that when you try launching the Launcher after the installation, it does nothing. That happens because you install the launcher on the ProgramFiles folder, that is a system folder. It's suggested to install the program in a different folder.
 
 > How to fix
