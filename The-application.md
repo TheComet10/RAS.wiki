@@ -31,10 +31,10 @@ This is very complex to understand, but I'll make it more clear. You'll firstly 
 * **MS2**: sets the state of MicroStepping 2;
 > What is MicroStepping?
 
-Using MicroStepping let you change the number of steps inside a single step, for example, if you do 1 step, it can be 4 micro steps.
+Using MicroStepping let you change the number of steps inside a single step, for example, if you do 1 step, it can be 8 micro steps.
 * MS1 = 0 and MS2 = 0 sets the micro steps to 8;
 * MS1 = 0 and MS2 = 1 sets the micro steps to 2;
 * MS1 = 1 and MS2 = 0 sets the micro steps to 4;
 * MS1 = 1 and MS2 = 1 sets the micro steps to 16.
 
-So, yes, you'll always have micro steps, and the number of steps per minute is **Clock** multiplied by **Total MS** (in this case is 400 SPM).
+So, yes, you'll always have micro steps, and the number of steps per minute is **Clock** multiplied by **Total MS** (in this case is 1600 SPM).
