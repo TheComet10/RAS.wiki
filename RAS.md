@@ -10,5 +10,5 @@ Let us know what you think in the [discussions](https://github.com/TheComet10/RA
 
 ***
 
-### Who are us?
+### Who are we?
 We are just a little group of italian highschool students, but the most work here is done by myself, Federico Pomini; the others work for the physical part of the project.
