@@ -3,7 +3,7 @@
 An installer, for those who didn't knew before reading that, is an executable that installs a more complex program without any external files needed.
 
 ### How can I use an installer?
-Just click on in...
+Just click on it...
 
 
 ### How do I install the RAS installer?
