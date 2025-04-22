@@ -1,5 +1,5 @@
 # What is RAS?
-**RAS** stands for **Robotic Arm Simulator**, and, as you can read, it's an opensource application made with unity that simulates a robotic arm. In the future will be added concrete functions that can control real life robotic arms. It have it's own launcher that auto updates to the newest version of the app, and it can be downloaded via the [installer](https://github.com/TheComet10/RAS/wiki/Installer).
+**RAS** stands for **Robotic Arm Simulator**, and, as you can read, it's an opensource application made with unity that simulates a robotic arm. In the future will be added concrete functions that can control real life robotic arms. It has it's own launcher that auto updates to the newest version of the app, and it can be downloaded via the [installer](https://github.com/TheComet10/RAS/wiki/Installer).
 
 We despose, for now, of just one simulated arm, but we expect to grow, so...
 
