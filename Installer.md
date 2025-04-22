@@ -18,6 +18,6 @@ It seems that when you try launching the Launcher after the installation, it doe
 
 > How to fix
 
-You have to delete the desktop connection and remove the RAS from start; after that you have to acces this path: `C:\Program Files (x86)\Comet Industries\RAS Installer\Launcher`, select `RAS_AppLauncer.exe` (Yeah, I have to fix this) and add this to start and create a connection, than tranfer it to the desktop. Doing this you'll fix the problem.
+You have to delete the desktop connection and remove RAS from start; after that you have to acces this path: `C:\Program Files (x86)\Comet Industries\RAS Installer\Launcher`, select `RAS_AppLauncer.exe` (Yeah, I have to fix this) and add this to start and create a connection, than tranfer it to the desktop. Doing this you'll fix the problem.
 
 **REMEMBER TO OPEN AS AN ADMINISTRATOR THE FIRST TIME**
